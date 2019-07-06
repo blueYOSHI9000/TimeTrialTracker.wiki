@@ -3,7 +3,7 @@ All files are saved as .xml files and as such need to follow the XML Syntax (jus
 First step is to copy this into an empty file:
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
-<timetrial version="0">
+<timetrial version="1.0.1">
 
 </timetrial>
 ```
@@ -97,7 +97,11 @@ All credits store info about who helped to create the leaderboard and to credit 
 	- name: Name of the person
 	- url: Url of the persons website/account
 	- source: Link to the place where they stored all the times previously
-- `<creator />` credits who created the leaderboard. Uses same attributes as `<times />`
+	- custom: Custom HTML code that replaces the normal one (symbols like < > " & need to be replaced with [symbol codes](https://www.rapidtables.com/web/html/html-codes.html))
+- `<creator />` credits who created the leaderboard. - Attributes:
+	- name: Name of the person
+	- url: Url of the persons website/account
+	- custom: Custom HTML code that replaces the normal one (symbols like < > " & need to be replaced with [symbol codes](https://www.rapidtables.com/web/html/html-codes.html))
 - `<background />` credits who created the background. Uses same attributes as `<times />` with one additional attribute:
 	- official: If this exists it's official artwork, all other attributes won't be used in this case.
 - `<frontbg />` credits who created the front background. Uses same attributes as `<background />`
