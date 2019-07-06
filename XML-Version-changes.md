@@ -1,0 +1,12 @@
+## How versions are handled
+`version="1.3.16"`
+- "16" is for minor changes/additions that are fully backwards-compatible (like adding a new attribute which doesn't affect anything else)
+- "3" is for changes/additions which aren't backwards-compatible (like completely replacing a attribute)
+- "1" is the major version, only changed for major rewrites to the system (so likely never)
+
+# Changelog
+[pre 1.0.1/0](https://github.com/blueYOSHI9000/TimeTrialTracker/wiki/Add-a-new-game/645469daeb0459692bb5cbddd08da8c1de607032)
+- Only used "0" as a version, initial release
+
+[1.0.1](https://github.com/blueYOSHI9000/TimeTrialTracker/wiki/Add-a-new-game/a8cacdff83115fe3a64ada5dce9ad58230c0bfb4)
+- Added "custom" attribute for credits
