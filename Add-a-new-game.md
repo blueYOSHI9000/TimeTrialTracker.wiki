@@ -3,7 +3,7 @@ All files are saved as .xml files and as such need to follow the XML Syntax (jus
 First step is to copy this into an empty file:
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
-<timetrial version="1.0.1">
+<timetrial version="1.0.2">
 
 </timetrial>
 ```
@@ -30,16 +30,18 @@ Another way is to just contact [blueYOSHI](https://twitter.com/yoshisrc) with a 
 ```xml
 <title short="CrashTrilogy">Crash Bandicoot N. Sane Trilogy</title>
 <logo src="logo.png" />
+<empty>Not avaible.</empty>
 ```
 - `<title>` specifies the games title in full. - Attribute:
 	- short: The short title without spaces or special characters, should also be the name of the folder that contains all images
 - `<logo />` contains the filename of the games logo inside it's "src" attribute.
+- `<empty>` specifies what gets displayed when there's no value for it (default is "N/A").
 
 ### Columns
 ```xml
 <columns>
 	<column name="track">Level</column>
-	<column name="time" type="sapphire">Sapphire</column>
+	<column name="time" type="sapphire" empty="No time avaible">Sapphire</column>
 	<column name="time" type="gold">Gold</column>
 	<column name="time" type="platin">Platinum</column>
 	<column name="time" type="dev">Dev Time</column>
@@ -52,6 +54,7 @@ Another way is to just contact [blueYOSHI](https://twitter.com/yoshisrc) with a 
 		- "time": Column displays all times with the specified type
 		- "name": Column displays all names with the specified type
 	- type Attribute is used to get all runs with the same type
+	- empty Attribute is used when a value is missing (overwrites `<empty>`, default is "N/A"), only used for that exact collumn
 
 ### Styles [Optional]
 ```xml
