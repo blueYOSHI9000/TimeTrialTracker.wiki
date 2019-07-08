@@ -10,3 +10,6 @@
 
 [1.0.1](https://github.com/blueYOSHI9000/TimeTrialTracker/wiki/Add-a-new-game/a8cacdff83115fe3a64ada5dce9ad58230c0bfb4)
 - Added "custom" attribute for credits
+
+[1.0.2](https://github.com/blueYOSHI9000/TimeTrialTracker/wiki/Add-a-new-game/ecc3391b081850328e866b3e3629b7cb661296f3)
+- Added `<empty>` and "empty" attributes in case a value is missing
