@@ -3,7 +3,7 @@ All files are saved as .xml files and as such need to follow the XML Syntax (jus
 First step is to copy this into an empty file:
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
-<timetrial version="1.0.2">
+<timetrial version="1.1.0">
 
 </timetrial>
 ```
@@ -24,7 +24,7 @@ Once done, create a Pull Request and submit the files with it and wait until it'
 Another way is to just contact [blueYOSHI](https://twitter.com/yoshisrc) with a link to the file, no need to edit index.html or anything this way.
 
 ## Metadata
-`<metadata> </metadata` Contains the following elements.
+`<metadata> </metadata>` Contains the following elements.
 
 ### Title & Logo
 ```xml
@@ -39,14 +39,14 @@ Another way is to just contact [blueYOSHI](https://twitter.com/yoshisrc) with a 
 
 ### Columns
 ```xml
-<columns>
+<columnlist>
 	<column name="track">Level</column>
 	<column name="time" type="sapphire" empty="No time avaible">Sapphire</column>
 	<column name="time" type="gold">Gold</column>
 	<column name="time" type="platin">Platinum</column>
 	<column name="time" type="dev">Dev Time</column>
-	<column name="name" type="dev">Dev Name</column>
-</columns>
+	<column name="name" type="dev" hidden="true">Dev Name</column>
+</columnlist>
 ```
 - `<column>` Attributes:
 	- name Attribute can contain:
@@ -55,6 +55,42 @@ Another way is to just contact [blueYOSHI](https://twitter.com/yoshisrc) with a 
 		- "name": Column displays all names with the specified type
 	- type Attribute is used to get all runs with the same type
 	- empty Attribute is used when a value is missing (overwrites `<empty>`, default is "N/A"), only used for that exact collumn
+	- hidden Attrubute is used to hide a column
+
+### Presets [Optional]
+```xml
+<presetlist>
+	<preset name="Relict Difficulty">
+		<option name="Easy">
+			<toggle name="time" type="easy" force="show" />
+			<toggle name="time" type="hard" force="hide" />
+		</option>
+		<option name="Hard">
+			<toggle name="time" type="easy" force="hide" />
+			<toggle name="time" type="hard" force="show" />
+		</option>
+	</preset>
+	<preset name="Toggle ghosts" type="button" notitle="true" hidden="true">
+		<option name="Toggle ghosts">
+			<toggle name="time" type="ntropy" />
+			<toggle name="time" type="oxide" />
+		</option>
+	</preset>
+</presetlist>
+```
+- `<preset>` stores one Preset - Attributes:
+	- name: The name of the preset
+	- type: Defines the type of preset, can be either one:
+		- radio (default): Each `<option>` is a seperate option to select, can only select one at a time
+		- button: Gives one button which executes the first `<option>`
+	- notitle: Hides the title if true
+	- hidden: Hides the preset if true
+- `<option>` stores one option (depends on the `<preset>` type attribute) - Attribute:
+	- name: The name of the option
+- `<toggle>` gets executed when an option is selected - Attributes:
+	- name: The column name
+	- type: The column type
+	- force: If a column should get hidden ("hide") or shown ("show"), toggles it if empty
 
 ### Styles [Optional]
 ```xml
