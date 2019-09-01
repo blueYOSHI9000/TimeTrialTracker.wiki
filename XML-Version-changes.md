@@ -13,3 +13,8 @@
 
 [1.0.2](https://github.com/blueYOSHI9000/TimeTrialTracker/wiki/Add-a-new-game/ecc3391b081850328e866b3e3629b7cb661296f3)
 - Added `<empty>` and "empty" attributes in case a value is missing
+
+[1.1.0](https://github.com/blueYOSHI9000/TimeTrialTracker/wiki/Add-a-new-game)
+- Added Presets
+- Added "hidden" attributes for columns
+- Renamed `<columns>` to `<columnlist>`
