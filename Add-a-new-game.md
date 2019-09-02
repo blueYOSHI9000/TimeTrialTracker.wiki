@@ -3,7 +3,7 @@ All files are saved as .xml files and as such need to follow the XML Syntax (jus
 First step is to copy this into an empty file:
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
-<timetrial version="1.1.0">
+<timetrial version="1.2.0">
 
 </timetrial>
 ```
@@ -40,16 +40,16 @@ Another way is to just contact [blueYOSHI](https://twitter.com/yoshisrc) with a 
 ### Columns
 ```xml
 <columnlist>
-	<column name="track">Level</column>
-	<column name="time" type="sapphire" empty="No time avaible">Sapphire</column>
-	<column name="time" type="gold">Gold</column>
-	<column name="time" type="platin">Platinum</column>
-	<column name="time" type="dev">Dev Time</column>
-	<column name="name" type="dev" hidden="true">Dev Name</column>
+	<column content="track">Level</column>
+	<column content="time" type="sapphire" empty="No time avaible">Sapphire</column>
+	<column content="time" type="gold">Gold</column>
+	<column content="time" type="platin">Platinum</column>
+	<column content="time" type="dev">Dev Time</column>
+	<column content="name" type="dev" hidden="true">Dev Name</column>
 </columnlist>
 ```
 - `<column>` Attributes:
-	- name Attribute can contain:
+	- content Attribute can contain:
 		- "track": Column displays all track names
 		- "time": Column displays all times with the specified type
 		- "name": Column displays all names with the specified type
@@ -62,18 +62,18 @@ Another way is to just contact [blueYOSHI](https://twitter.com/yoshisrc) with a 
 <presetlist>
 	<preset name="Relict Difficulty">
 		<option name="Easy">
-			<toggle name="time" type="easy" force="show" />
-			<toggle name="time" type="hard" force="hide" />
+			<toggle content="time" type="easy" force="show" />
+			<toggle content="time" type="hard" force="hide" />
 		</option>
 		<option name="Hard">
-			<toggle name="time" type="easy" force="hide" />
-			<toggle name="time" type="hard" force="show" />
+			<toggle content="time" type="easy" force="hide" />
+			<toggle content="time" type="hard" force="show" />
 		</option>
 	</preset>
 	<preset name="Toggle ghosts" type="button" notitle="true" hidden="true">
 		<option name="Toggle ghosts">
-			<toggle name="time" type="ntropy" />
-			<toggle name="time" type="oxide" />
+			<toggle content="time" type="ntropy" />
+			<toggle content="time" type="oxide" />
 		</option>
 	</preset>
 </presetlist>
@@ -88,7 +88,7 @@ Another way is to just contact [blueYOSHI](https://twitter.com/yoshisrc) with a 
 - `<option>` stores one option (depends on the `<preset>` type attribute) - Attribute:
 	- name: The name of the option
 - `<toggle>` gets executed when an option is selected - Attributes:
-	- name: The column name
+	- content: The column content type
 	- type: The column type
 	- force: If a column should get hidden ("hide") or shown ("show"), toggles it if empty
 
@@ -110,6 +110,7 @@ Another way is to just contact [blueYOSHI](https://twitter.com/yoshisrc) with a 
 	- style: custom CSS style (only enter a single value, will be applied to 'background')
 	- img: Uses the entered file
 	- color: Uses the entered color (can be HTML (#FFFFFF = white) or RGB (rgb(255, 255, 255) = white))
+	- repeat: If true it repeats the background instead of fixing it (CSS: "background-repeat: repeat;")
 - `<frontbg />` stores info about the front background (the one inside the border). Uses same attributes as `<background />`  
 - `<textcolor />` stores the color that should be used for text. Attributes should contain either HTML (#FFFFFF = white) or RGB (rgb(255, 255, 255) = white) - Attributes:  
 	- game: Changes the color for the games name
