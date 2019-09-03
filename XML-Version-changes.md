@@ -22,6 +22,6 @@
 [1.2.0](https://github.com/blueYOSHI9000/TimeTrialTracker/wiki/Add-a-new-game/a1d763941f9b6606420156981e85ee104bf340e9)
 - Renamed "name" attribute to "content"
 
-[1.3.0](https://github.com/blueYOSHI9000/TimeTrialTracker/wiki/Add-a-new-game/6587811085f35617608661f47c4b3cd3d01f043f)
+[1.3.0](https://github.com/blueYOSHI9000/TimeTrialTracker/wiki/Add-a-new-game/11dade6c6a0894f4816acd6f0a3d53eb8cce2fea)
 - Renamed "track" to "trackname" for columns
 - Renamed "type" to "pstype" for presets
