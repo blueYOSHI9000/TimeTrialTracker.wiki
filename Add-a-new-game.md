@@ -3,7 +3,7 @@ All files are saved as .xml files and as such need to follow the XML Syntax (jus
 First step is to copy this into an empty file:
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
-<timetrial version="1.2.0">
+<timetrial version="1.3.0">
 
 </timetrial>
 ```
